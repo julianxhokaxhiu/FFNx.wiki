@@ -1,3 +1,1 @@
-Welcome to the FFNx wiki!
-
-Feel free to explore the guide on the right to get into your desired section.
+All the documentation can now be found at this URL: https://github.com/julianxhokaxhiu/FFNx/tree/master/docs
